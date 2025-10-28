@@ -22,24 +22,3 @@ This repository contains the code and documentation for an Ad Campaign Performan
 
 - **Documentation**: Additional project documentation, such as a data dictionary or notes, can be found here.
 
-## How to Use
-
-To reproduce the analysis and visualize the results:
-
-1. Clone this repository to your local machine.
-2. Install the necessary dependencies listed in "requirements.txt."
-3. Open and run the Jupyter Notebook "Ad_Campaign_Analysis.ipynb."
-
-Feel free to reach out if you have any questions or would like to collaborate on this project.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute this code as long as you provide proper attribution and follow the terms of the license.
-
-## Contributors
-
-- Ishank verma(mailto:Ishank2610@gmail.com) - Data Analyst and Project Lead
-
-We welcome contributions and feedback from the community. If you'd like to contribute or report issues, please refer to our [Contribution Guidelines](Contribute.md).
-
-Thank you for exploring our Ad Campaign Performance Analysis project!
